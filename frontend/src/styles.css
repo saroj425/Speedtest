@@ -1,0 +1,114 @@
+body {
+  background: #f3f5f7;
+  font-family: "Inter", Arial, sans-serif;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* .title {
+  font-size: 32px;
+  color: #1a2a3a;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-align: center;
+} */
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+
+  /* Gradient color */
+  background: linear-gradient(135deg, #ff6a00, #ee0979); /* Change colors as you like */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* For Firefox */
+  background-clip: text;
+  color: transparent;
+}
+
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.card-title {
+  font-size: 15px;
+  color: #324b68;
+  margin-bottom: 10px;
+}
+
+.card-value {
+  font-size: 32px;
+  color: #0072ff;
+  font-weight: 800;
+}
+
+.button {
+  background: #0072ff;
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.button:hover {
+  background: #005ad6;
+}
+
+
+.card-grid {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 150px;
+  text-align: center;
+}
+
+.button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.network-info {
+  margin-top: 20px;
+}
+
+
+.progress-container {
+  margin-top: 20px;
+}
+
+progress {
+  width: 100%;
+  height: 20px;
+  margin-bottom: 10px;
+}
